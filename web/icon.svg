@@ -1,6 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#07090d"/>
-  <circle cx="256" cy="256" r="152" fill="#101923" stroke="#83dcff" stroke-width="8"/>
-  <circle cx="256" cy="256" r="108" fill="#172534" stroke="#edf4ff" stroke-opacity=".45" stroke-width="2"/>
-  <text x="256" y="292" fill="#edf4ff" font-family="Arial, sans-serif" font-size="112" font-weight="700" text-anchor="middle">S</text>
+  <defs>
+    <linearGradient id="orbit" x1="120" y1="110" x2="410" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78e6d1" />
+      <stop offset=".52" stop-color="#9d91ff" />
+      <stop offset="1" stop-color="#ff718b" />
+    </linearGradient>
+    <linearGradient id="mark" x1="180" y1="130" x2="335" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a1fff0" />
+      <stop offset=".54" stop-color="#f8f6ff" />
+      <stop offset="1" stop-color="#ff8ca1" />
+    </linearGradient>
+    <radialGradient id="background" cx="30%" cy="14%" r="94%">
+      <stop stop-color="#18222e" />
+      <stop offset="1" stop-color="#090c11" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="url(#background)" />
+  <circle cx="256" cy="256" r="180" fill="#101720" stroke="#293644" stroke-width="4" />
+  <path d="M142 191a180 180 0 0 1 270-36" fill="none" stroke="url(#orbit)" stroke-linecap="round" stroke-width="9" />
+  <path d="M368 321a180 180 0 0 1-270 36" fill="none" stroke="url(#orbit)" stroke-linecap="round" stroke-opacity=".72" stroke-width="7" />
+  <path
+    d="M69 33C65 28 60 25 53 25 44 25 38 30 38 37c0 7 6 10 16 13l6 2c7 2 11 6 11 13 0 9-7 15-17 15-8 0-14-3-19-9"
+    transform="scale(4.74074)"
+    fill="none"
+    stroke="url(#mark)"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    stroke-width="7.5"
+  />
+  <circle cx="396" cy="148" r="9" fill="#9cfff0" />
+  <circle cx="117" cy="364" r="7" fill="#ff849c" />
 </svg>

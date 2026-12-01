@@ -1,15 +1,16 @@
 :root {
   color-scheme: dark;
-  --background: #090b12;
+  --background: #090c11;
   --surface: #11141d;
   --surface-soft: rgba(255, 255, 255, 0.035);
   --text: #f5f3ed;
   --muted: #a4a7b3;
   --faint: #707482;
   --line: rgba(255, 255, 255, 0.11);
-  --accent: #c9f17b;
-  --accent-dark: #18220b;
-  --lavender: #c9b8ff;
+  --accent: #ff718b;
+  --accent-dark: #2a1219;
+  --lavender: #aaa0ff;
+  --mint: #78e6d1;
   --radius: 24px;
 }
 
@@ -27,8 +28,8 @@ body {
   margin: 0;
   color: var(--text);
   background:
-    radial-gradient(ellipse at 74% 9%, rgba(128, 106, 208, 0.13), transparent 31rem),
-    radial-gradient(ellipse at 8% 30%, rgba(167, 224, 90, 0.055), transparent 27rem),
+    radial-gradient(ellipse at 74% 9%, rgba(170, 160, 255, 0.13), transparent 31rem),
+    radial-gradient(ellipse at 8% 30%, rgba(120, 230, 209, 0.07), transparent 27rem),
     var(--background);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.5;
@@ -66,14 +67,14 @@ a:focus-visible, summary:focus-visible {
 }
 
 .brand-mark {
-  display: grid;
+  display: block;
   width: 30px;
   height: 30px;
-  place-items: center;
+  flex: 0 0 auto;
+  border: 1px solid rgba(255,255,255,.12);
   border-radius: 10px;
-  color: #14180d;
-  background: var(--accent);
-  font-size: 1rem;
+  object-fit: cover;
+  box-shadow: 0 6px 20px rgba(255,113,139,.16);
   letter-spacing: 0;
 }
 
@@ -128,8 +129,8 @@ a:focus-visible, summary:focus-visible {
   height: 7px;
   display: inline-block;
   border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 14px rgba(201, 241, 123, 0.65);
+  background: var(--mint);
+  box-shadow: 0 0 14px rgba(120, 230, 209, 0.65);
 }
 
 h1, h2, h3, p { margin-top: 0; }
@@ -144,9 +145,8 @@ h1 {
 
 h1 span {
   color: var(--accent);
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 400;
-  font-style: italic;
+  font-weight: 650;
+  font-style: normal;
   letter-spacing: -0.07em;
 }
 
@@ -181,8 +181,8 @@ h1 span {
 }
 
 .button:hover { transform: translateY(-2px); }
-.button-light { color: #171b10; background: var(--accent); }
-.button-light:hover { background: #d7fa92; }
+.button-light { color: #251017; background: var(--accent); }
+.button-light:hover { background: #ff8c9f; }
 .button-outline { color: var(--text); border-color: var(--line); background: rgba(255,255,255,.025); }
 .button-outline:hover { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.24); }
 .button.is-unavailable { color: var(--muted); background: #282a32; cursor: not-allowed; }
@@ -254,7 +254,7 @@ h1 span {
 }
 
 .orbit-one { transform: rotate(-32deg); }
-.orbit-two { width: 360px; height: 140px; transform: rotate(42deg); border-color: rgba(201, 241, 123, .2); }
+.orbit-two { width: 360px; height: 140px; transform: rotate(42deg); border-color: rgba(120, 230, 209, .2); }
 .orbit-three { width: 390px; height: 170px; transform: rotate(87deg); border-color: rgba(255, 255, 255, .1); }
 
 .floating-card {
@@ -316,7 +316,7 @@ h2 { margin-block: 12px 0; font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 55
 .iphone-card { background: radial-gradient(ellipse at top right, rgba(201,184,255,.1), transparent 55%), rgba(255,255,255,.025); }
 .platform-topline { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .platform-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 14px; font-size: 1.15rem; font-weight: 750; }
-.android-icon { color: var(--accent); background: rgba(201,241,123,.1); }
+.android-icon { color: var(--accent); background: rgba(255,113,139,.1); }
 .apple-icon { color: var(--lavender); background: rgba(201,184,255,.13); }
 .availability { display: flex; align-items: center; gap: 7px; color: var(--accent); font-size: .61rem; font-weight: 750; letter-spacing: .12em; }
 .availability i { width: 6px; height: 6px; }
@@ -358,11 +358,11 @@ h2 { margin-block: 12px 0; font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 55
   gap: 28px;
   margin-block: 100px;
   padding: clamp(26px, 5vw, 56px);
-  border: 1px solid rgba(201,241,123,.18);
+  border: 1px solid rgba(255,113,139,.18);
   border-radius: var(--radius);
-  background: radial-gradient(ellipse at left top, rgba(201,241,123,.08), transparent 60%), rgba(255,255,255,.025);
+  background: radial-gradient(ellipse at left top, rgba(255,113,139,.08), transparent 60%), rgba(255,255,255,.025);
 }
-.privacy-mark { width: 72px; height: 72px; display: grid; place-items: center; border: 1px solid rgba(201,241,123,.4); border-radius: 24px; color: var(--accent); font-size: 2rem; }
+.privacy-mark { width: 72px; height: 72px; display: grid; place-items: center; border: 1px solid rgba(255,113,139,.4); border-radius: 24px; color: var(--accent); font-size: 2rem; }
 .privacy-section h2 { margin-bottom: 16px; }
 .privacy-section p { max-width: 690px; color: var(--muted); font-size: .88rem; line-height: 1.8; }
 .privacy-section .text-link { display: inline-block; margin-top: 6px; }
@@ -388,7 +388,7 @@ h2 { margin-block: 12px 0; font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 55
 }
 .site-footer > span { color: var(--faint); font-size: .73rem; }
 .footer-brand { font-size: .68rem; }
-.footer-brand .brand-mark { width: 25px; height: 25px; border-radius: 8px; font-size: .84rem; }
+.footer-brand .brand-mark { width: 25px; height: 25px; border-radius: 8px; }
 
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 
